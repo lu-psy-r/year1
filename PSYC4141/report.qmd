@@ -107,7 +107,7 @@ You will test your hypothesis using **correlation**. You will run this analysis 
 
 You submit a single Quarto document (.qmd). It contains your report text *and* the code that produces your analysis, so that anyone can see exactly how your numbers were produced.
 
-You can use this [**Quarto template**](files/report/4141_report_template.qmd) to get started.
+You can use this [`Quarto template.zip`](files/report/4141_report_template.zip){download="4141_report_template.zip"} to get started.
 
 - You write the code for your analysis yourself, using what you have learned in previous weeks. You do not need to learn advanced Quarto features.
 - You type the numbers into your text yourself, reading them from your output. The values you report must come from your output, but you round them as APA requires (the Writing Guidance explains how), so you will not copy every decimal place.
