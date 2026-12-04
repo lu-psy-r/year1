@@ -869,12 +869,6 @@ Information about this lab activity will be added as soon as possible.
 
 ## Answers {#sec-4141-w9-answers}
 
-::: callout-tip
-Answers to the questions in lab activities will be shared after the
-final lab session of the week has concluded (Thursday afternoon)
-:::
-
-:::: {.content-hidden}
 ### Lab activity 1:
 
 **Questions Step 2**
@@ -984,4 +978,4 @@ a. No. Without this participant, the interaction estimate falls from 0.004104 to
 b. Whether the interaction is significant depends on one participant out of 478, so we should be cautious about it. The direction of the effect is the same without the participant, but the evidence is weaker. We should not remove a participant just because doing so changes the result. We could check whether the score is likely to be valid (for example, whether it might be a data entry error), and we can report the analysis with and without the participant so that readers can judge for themselves. A replication with new data would tell us more. This is an example of *results vary*, the theme of this week's lectures, and of the sampling variation you saw in the app in Pre-lab activity 2. 
 
 ::: 
-:::
+
