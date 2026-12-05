@@ -1,0 +1,92 @@
+---
+title: 10. Week 10 - Putting it all together
+subtitle: Written by Margriet Groen
+order: 10 # ensure this is one more than the previous script
+editor:
+  markdown:
+    wrap: 72
+---
+
+```{r}
+#| eval: false
+#| echo: false
+#| warning: false
+#| message: false
+#| copy-code: true
+
+```
+
+::: {.callout-note title="Overview"}
+This week we focus on analysing the data you collected as part of the group project.
+
+There is no new lecture content. Instead, in the sections below, we sign-post to relevant sections of earlier weeks to support the process. These steps were also discussed in last week's lab sessions.
+
+You can navigate to each in the side bar on the right
+:::
+
+## Writing the research report - a step-by-step guide {#sec-4141-w10-report-steps}
+
+::: callout-tip
+All the information about the research report is on **The Report page** [here](report.qmd). If you didn't watch the video about the report in an earlier week, you can find it in the section with *Key information* [here](report.qmd#sec-4141-report-key-information).
+:::
+
+### Step 1: Download the Quarto template
+Write your research report using the Quarto template. It contains your report text and the code that produces your analysis, so that anyone can see exactly how your numbers were produced. You can download the template from the Report page [here](report.qmd#sec-4141-report-structure-quarto).
+
+### Step 2: Develop your Introduction
+Your pre-registration, the feedback on it and your responses to that feedback together give you a strong starting point for your introduction. In the pre-registration you made decisions about your research question, hypotheses and measures. The feedback asked you to look closely at those decisions, and your responses show how you justified or changed them. That reasoning is the basis of the argument your introduction needs to make: why your study makes sense and why it is designed the way it is. You can complete the *Building the rationale for your study* activity to help you turn these notes into a plan. You can download the activity from the Further help and resources section on the Report page
+[here](report.qmd#sec-4141-report-resources).
+
+### Step 3: Revisit the Key readings
+Revisit the *Key readings* listed on the Project page [here](project.qmd#sec-4141-project-reading) to get started on a review of relevant literature to use in your introduction.
+
+### Step 4: Write the Measures and Procedure sections of your Method
+Use the information you gathered as part of the *Preparing your study for Gorilla* activity to write the Measures and Procedure sections of your Method. You can revisit this activity [here](project.qmd#sec-4141-project-prep).
+
+### Step 5: Develop your analysis script and analyse your data
+
+::: callout-warning
+You will test your hypothesis using **correlation**. You will run this analysis yourself in R, inside your Quarto document. You will use the group dataset, but you must run, interpret and report the analysis yourself.
+:::
+
+During the week 9 lab session, we worked on developing an analysis script in 3 steps:
+
+#### 1. Map the analysis pipeline
+You completed a Mentimeter activity on your tables to order key steps in the analysis pipeline.
+
+As a minimum, your analysis pipeline should contain the following steps:
+
+1. Load packages
+2. Read in data
+3. Data wrangling (such as removing any participants who do not meet eligibility criteria)
+4. Reverse score questionnaire items if necessary
+5. Calculate total/mean scores per particicpant for each measure
+6. Explore your data by building histograms and scatterplots
+7. Calculate descriptive statistics
+8. Check assumptions for correlation analysis
+9. Conduct the correlation analysis
+10. Finalise any plots that you want to include in your report (such as a scatterplot), making sure that the plot is easy to interpret for the reader
+
+#### 2. Create a skeleton
+In the Results section of the Quarto template, insert a code chunk for each step, and add a comment describing what it should do.
+
+::: {.callout-tip}
+```r
+#| label: load packages
+```
+:::
+
+#### 3. Fill in the gaps
+From scripts from previous weeks, find the relevant code and copy it to the relevant code chunk.
+
+### Step 6: Write the remaining sections of your report
+Once you have completed your analysis, you can write the Participants section of your Method. You can now also write the Results and Discussion sections. Consult the *Writing guide* on the Report page [here](report.qmd#sec-4141-report-writing-guide) for detailed guidance on what each section should contain. 
+
+### Step 7: Finalise your References and check APA guidance
+Check that you have followed **APA 7** for in-text citations, the reference list, and the presentation of statistics, tables and figures. Consult the *Writing guide* on the Report page [here](report.qmd#sec-4141-report-writing-guide) for relevant APA guidance per section. The summary in this section of the *Writing guide* [here](report.qmd#sec-4141-guide-apa) is also useful.
+
+### Step 8: Check your report
+You can use the checklist at the end of the *Writing guide* [here](report.qmd#sec-4141-guide-checklist) to check your report against the marking criteria before you submit. 
+
+### Step 9: Submit your report
+You will submit your report and associated documents on Moodle. More information on how to do this will be added soon.
