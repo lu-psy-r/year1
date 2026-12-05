@@ -45,7 +45,7 @@ Use the information you gathered as part of the *Preparing your study for Gorill
 
 ### Step 5: Develop your analysis script and analyse your data
 
-::: callout-warning
+::: callout-note
 You will test your hypothesis using **correlation**. You will run this analysis yourself in R, inside your Quarto document. You will use the group dataset, but you must run, interpret and report the analysis yourself.
 :::
 
