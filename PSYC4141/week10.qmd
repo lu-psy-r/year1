@@ -89,4 +89,103 @@ Check that you have followed **APA 7** for in-text citations, the reference list
 You can use the checklist at the end of the *Writing guide* [here](report.qmd#sec-4141-guide-checklist) to check your report against the marking criteria before you submit. 
 
 ### Step 9: Submit your report
-You will submit your report and associated documents on Moodle. More information on how to do this will be added soon.
+When you have finished writing, you submit **three files** on Moodle:
+
+- your **Quarto document (.qmd)** file (the file you have been writing in),
+- a **Word document (.docx)** made from it, and
+- the [*Feedback Title sheet*](files/report/Feedback_Titlesheet_Accessibility_2023_KD.docx) as a **Word document (.docx)**.
+
+::: {.callout-important title="Academic integrity"}
+PSYC4141 is a [**RED**]{style="color: red;"} module. This means that you must not use Gen AI tools for any aspect of your work. You will need to confirm that you have not used AI to generate or edit your thoughts/content/words using the *AI Transparency Sheet* that is part of the [*Feedback Title sheet*](files/report/Feedback_Titlesheet_Accessibility_2023_KD.docx). For those students with an ILSP that permits the use of AI tools, you will need to indicate that you have used them and complete an AI transparency appendix as outlined for [**AMBER**]{style="color: #FFBF00;"} and [**GREEN**]{style="color: green;"} modules.
+
+Please refer to the general [**Assessment Guidance**](https://modules.lancaster.ac.uk/course/section.php?id=575532) on Moodle including the [**Lancaster University Department of Psychology Academic Integrity Student Guide**](files/report/LU_Psychology_Academic_Integrity_Student_Guide.pdf) for further details.
+:::
+
+This guide takes you through each step. Before you start, add one line to your report so that it renders as a Word document.
+
+#### Step A: Set Your Report to Render as a Word Document
+
+The template you downloaded does not yet say which format to render to, so you need to add this yourself. You only need to do this once.
+
+1. Open your report (.qmd file) in RStudio.
+2. Click **Source** at the top-left of the document toolbar. This shows the plain text of your file, which makes the next step easier.
+3. At the very top of your file there is a section between two lines of three dashes (`---`). This is called the YAML header. Find the line that says `execute:`.
+4. Click at the start of the `execute:` line, press Enter to make an empty line above it, and type:
+
+```yaml
+format: docx
+```
+
+Your YAML header should now look like this (your title will be different):
+
+```yaml
+---
+title: "Your Title Here: Say What the Study Is About"
+author: "Your student ID (not your name)"
+date: today
+abstract: |
+  Your abstract ...
+format: docx
+execute:
+  echo: true
+---
+```
+
+::: {.callout-important title="Check the details"}
+- `format: docx` must start at the **left edge**, with no spaces in front of it, just like `execute:`.
+- Use a colon and a space after `format`, and write `docx` in lower case.
+- Make sure the line sits between the two `---` lines, not inside your abstract.
+:::
+
+5. Save your file. You can now switch back to **Visual** mode if you prefer.
+
+#### Step B: Render to Word
+
+1. Save your file (**File → Save**, or **Cmd + S** on a Mac / **Ctrl + S** on Windows).
+2. Click the **Render** button at the top of your document (the blue arrow), or press **Cmd + Shift + K** (Mac) / **Ctrl + Shift + K** (Windows).
+3. RStudio runs all your code from top to bottom and builds a Word document. This can take a minute.
+
+::: {.callout-tip title="If rendering stops with an error"}
+If any code block has an error, rendering stops. An error message appears in the **Background Jobs** tab (bottom-left of RStudio) and tells you which code block failed. Fix that code, save, and click **Render** again.
+
+Your code must run without errors from top to bottom. If it runs when you click through the blocks one by one but not when you render, check that every object you use is created in an earlier code block in the file (for example, that the data is loaded near the top).
+:::
+
+When rendering works, your browser may download the Word document straight away or ask you to allow a pop-up. You don't need either: the file is also saved on the server, and Step 3 shows you where.
+
+#### Step C: Find Your Files
+
+1. Go to the **Files** tab (bottom-right of RStudio).
+2. Open the folder where your .qmd file is saved. If you are not sure where that is, hover over the name of your file in the tab at the top of the document to see its location.
+3. You should see two files with the same name: one ending in **.qmd** (your working file) and one ending in **.docx** (your rendered report). Check the time in the **Modified** column to make sure the .docx is the one you just rendered.
+
+#### Step D: Download (Export) Your Files from the Server
+
+Download each file **separately**:
+
+1. In the Files tab, tick the box next to your **.qmd** file only.
+2. Click the gear icon (**More**) at the top of the Files tab and choose **Export...**
+3. Keep the file name as it is and click **Download**. The file goes to your computer's Downloads folder.
+4. Untick the .qmd file, tick the **.docx** file, and do the same again.
+
+::: {.callout-note title="Why one at a time?"}
+If you tick both files at once, RStudio downloads them together as a single .zip file. Moodle needs the two separate files.
+:::
+
+#### Step E: Check Your Word Document
+
+Open the .docx file on your own computer and check that:
+
+- every section of your report is there, in the right order;
+- your code and its output are shown;
+- your tables and figures appear;
+- no instructions or comments from the template are left over;
+- every number in your text matches your output.
+
+If anything is wrong, fix it in the .qmd file in RStudio, save, render again (Step 2), and download both files again (Step 4).
+
+#### Step F: Submit on Moodle
+
+1. Go to the submission point for this assignment on Moodle.
+2. Upload **all three** files from your Downloads folder: the .qmd and the .docx and the Feedback title sheet.
+3. Check that all three files are listed, then submit.

@@ -438,9 +438,145 @@ Tip
 </section>
 <section id="step-9-submit-your-report" class="level3">
 <h3 class="anchored" data-anchor-id="step-9-submit-your-report">Step 9: Submit your report</h3>
-<p>You will submit your report and associated documents on Moodle. More information on how to do this will be added soon.</p>
+<p>When you have finished writing, you submit <strong>three files</strong> on Moodle:</p>
+<ul>
+<li>your <strong>Quarto document (.qmd)</strong> file (the file you have been writing in),</li>
+<li>a <strong>Word document (.docx)</strong> made from it, and</li>
+<li>the <a href="files/report/Feedback_Titlesheet_Accessibility_2023_KD.docx"><em>Feedback Title sheet</em></a> as a <strong>Word document (.docx)</strong>.</li>
+</ul>
+<div class="callout callout-style-default callout-important callout-titled" title="Academic integrity">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Academic integrity
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>PSYC4141 is a <span style="color: red;"><strong>RED</strong></span> module. This means that you must not use Gen AI tools for any aspect of your work. You will need to confirm that you have not used AI to generate or edit your thoughts/content/words using the <em>AI Transparency Sheet</em> that is part of the <a href="files/report/Feedback_Titlesheet_Accessibility_2023_KD.docx"><em>Feedback Title sheet</em></a>. For those students with an ILSP that permits the use of AI tools, you will need to indicate that you have used them and complete an AI transparency appendix as outlined for <span style="color: #FFBF00;"><strong>AMBER</strong></span> and <span style="color: green;"><strong>GREEN</strong></span> modules.</p>
+<p>Please refer to the general <a href="https://modules.lancaster.ac.uk/course/section.php?id=575532"><strong>Assessment Guidance</strong></a> on Moodle including the <a href="files/report/LU_Psychology_Academic_Integrity_Student_Guide.pdf"><strong>Lancaster University Department of Psychology Academic Integrity Student Guide</strong></a> for further details.</p>
+</div>
+</div>
+<p>This guide takes you through each step. Before you start, add one line to your report so that it renders as a Word document.</p>
+<section id="step-a-set-your-report-to-render-as-a-word-document" class="level4">
+<h4 class="anchored" data-anchor-id="step-a-set-your-report-to-render-as-a-word-document">Step A: Set Your Report to Render as a Word Document</h4>
+<p>The template you downloaded does not yet say which format to render to, so you need to add this yourself. You only need to do this once.</p>
+<ol type="1">
+<li>Open your report (.qmd file) in RStudio.</li>
+<li>Click <strong>Source</strong> at the top-left of the document toolbar. This shows the plain text of your file, which makes the next step easier.</li>
+<li>At the very top of your file there is a section between two lines of three dashes (<code>---</code>). This is called the YAML header. Find the line that says <code>execute:</code>.</li>
+<li>Click at the start of the <code>execute:</code> line, press Enter to make an empty line above it, and type:</li>
+</ol>
+<div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span><span class="at"> docx</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Your YAML header should now look like this (your title will be different):</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Title Here: Say What the Study Is About"</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">author</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your student ID (not your name)"</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">date</span><span class="kw">:</span><span class="at"> today</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="fu">abstract</span><span class="kw">: </span><span class="ch">|</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  Your abstract ...</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span><span class="at"> docx</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="fu">execute</span><span class="kw">:</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">echo</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="callout callout-style-default callout-important callout-titled" title="Check the details">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Check the details
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><code>format: docx</code> must start at the <strong>left edge</strong>, with no spaces in front of it, just like <code>execute:</code>.</li>
+<li>Use a colon and a space after <code>format</code>, and write <code>docx</code> in lower case.</li>
+<li>Make sure the line sits between the two <code>---</code> lines, not inside your abstract.</li>
+</ul>
+</div>
+</div>
+<ol start="5" type="1">
+<li>Save your file. You can now switch back to <strong>Visual</strong> mode if you prefer.</li>
+</ol>
+</section>
+<section id="step-b-render-to-word" class="level4">
+<h4 class="anchored" data-anchor-id="step-b-render-to-word">Step B: Render to Word</h4>
+<ol type="1">
+<li>Save your file (<strong>File → Save</strong>, or <strong>Cmd + S</strong> on a Mac / <strong>Ctrl + S</strong> on Windows).</li>
+<li>Click the <strong>Render</strong> button at the top of your document (the blue arrow), or press <strong>Cmd + Shift + K</strong> (Mac) / <strong>Ctrl + Shift + K</strong> (Windows).</li>
+<li>RStudio runs all your code from top to bottom and builds a Word document. This can take a minute.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="If rendering stops with an error">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+If rendering stops with an error
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If any code block has an error, rendering stops. An error message appears in the <strong>Background Jobs</strong> tab (bottom-left of RStudio) and tells you which code block failed. Fix that code, save, and click <strong>Render</strong> again.</p>
+<p>Your code must run without errors from top to bottom. If it runs when you click through the blocks one by one but not when you render, check that every object you use is created in an earlier code block in the file (for example, that the data is loaded near the top).</p>
+</div>
+</div>
+<p>When rendering works, your browser may download the Word document straight away or ask you to allow a pop-up. You don’t need either: the file is also saved on the server, and Step 3 shows you where.</p>
+</section>
+<section id="step-c-find-your-files" class="level4">
+<h4 class="anchored" data-anchor-id="step-c-find-your-files">Step C: Find Your Files</h4>
+<ol type="1">
+<li>Go to the <strong>Files</strong> tab (bottom-right of RStudio).</li>
+<li>Open the folder where your .qmd file is saved. If you are not sure where that is, hover over the name of your file in the tab at the top of the document to see its location.</li>
+<li>You should see two files with the same name: one ending in <strong>.qmd</strong> (your working file) and one ending in <strong>.docx</strong> (your rendered report). Check the time in the <strong>Modified</strong> column to make sure the .docx is the one you just rendered.</li>
+</ol>
+</section>
+<section id="step-d-download-export-your-files-from-the-server" class="level4">
+<h4 class="anchored" data-anchor-id="step-d-download-export-your-files-from-the-server">Step D: Download (Export) Your Files from the Server</h4>
+<p>Download each file <strong>separately</strong>:</p>
+<ol type="1">
+<li>In the Files tab, tick the box next to your <strong>.qmd</strong> file only.</li>
+<li>Click the gear icon (<strong>More</strong>) at the top of the Files tab and choose <strong>Export…</strong></li>
+<li>Keep the file name as it is and click <strong>Download</strong>. The file goes to your computer’s Downloads folder.</li>
+<li>Untick the .qmd file, tick the <strong>.docx</strong> file, and do the same again.</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled" title="Why one at a time?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Why one at a time?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you tick both files at once, RStudio downloads them together as a single .zip file. Moodle needs the two separate files.</p>
+</div>
+</div>
+</section>
+<section id="step-e-check-your-word-document" class="level4">
+<h4 class="anchored" data-anchor-id="step-e-check-your-word-document">Step E: Check Your Word Document</h4>
+<p>Open the .docx file on your own computer and check that:</p>
+<ul>
+<li>every section of your report is there, in the right order;</li>
+<li>your code and its output are shown;</li>
+<li>your tables and figures appear;</li>
+<li>no instructions or comments from the template are left over;</li>
+<li>every number in your text matches your output.</li>
+</ul>
+<p>If anything is wrong, fix it in the .qmd file in RStudio, save, render again (Step 2), and download both files again (Step 4).</p>
+</section>
+<section id="step-f-submit-on-moodle" class="level4">
+<h4 class="anchored" data-anchor-id="step-f-submit-on-moodle">Step F: Submit on Moodle</h4>
+<ol type="1">
+<li>Go to the submission point for this assignment on Moodle.</li>
+<li>Upload <strong>all three</strong> files from your Downloads folder: the .qmd and the .docx and the Feedback title sheet.</li>
+<li>Check that all three files are listed, then submit.</li>
+</ol>
 
 
+</section>
 </section>
 </section>
 

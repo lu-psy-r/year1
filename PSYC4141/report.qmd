@@ -52,7 +52,7 @@ The slides presented in the videos can be downloaded as a web page. You can down
 
 **When** is the deadline? **Friday of Week 10 at 12 noon (Friday 11th December 2026)**
 
-**How** do you submit your coursework? You need to submit 2 documents: 1) Submit your report as a Quarto document (.qmd) and your *Feedback title sheet* as a Word document (.docx) via the submission space on the PSYC4141 Moodle page.
+**How** do you submit your coursework? You need to submit 3 documents: 1) Submit your report as a Quarto document (.qmd), 2) A Word document made from the Quarto document by rendering it, and 3) your *Feedback title sheet* as a Word document (.docx) via the submission space on the PSYC4141 Moodle page.
 
 **How** does the report contribute to your module mark? The mark for the report accounts for 35% of your module mark.
 :::
@@ -102,7 +102,7 @@ You will test your hypothesis using **correlation**. You will run this analysis 
 
 ### The Quarto document {#sec-4141-report-structure-quarto}
 
-You submit a single Quarto document (.qmd). It contains your report text *and* the code that produces your analysis, so that anyone can see exactly how your numbers were produced.
+One of the documents you submit is a Quarto document (.qmd). It contains your report text *and* the code that produces your analysis, so that anyone can see exactly how your numbers were produced.
 
 You can use this [`Quarto template.zip`](files/report/4141_report_template.zip){download="4141_report_template.zip"} to get started.
 
