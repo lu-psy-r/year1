@@ -348,9 +348,9 @@ Your Quarto document has to include the code for your descriptive statistics, yo
 ::: {.callout-tip title="Text, table or figure?"}
 How you present your numbers depends mainly on how many there are. A useful rule of thumb:
 
-- **Three or fewer numbers:** write them in a sentence. A table for two means would be more work for the reader than one sentence.
-- **About 4 to 20 numbers:** use a table, especially if the reader needs to compare values (for example, the means and standard deviations of several variables).
-- **More than about 20 numbers, or a pattern or relationship:** use a figure. A scatterplot shows a correlation more clearly than any list of numbers.
+- **Three or fewer numbers:** Write them in a sentence. A table for two means would be more work for the reader than one sentence.
+- **About 4 to 20 numbers:** Use a table, especially if the reader needs to compare values (for example, the means and standard deviations of several variables).
+- **More than about 20 numbers, or a pattern or relationship:** Use a figure. A scatterplot shows a correlation more clearly than any list of numbers.
 
 A paragraph that has almost as many numbers as words is a sign that you need a table.
 
