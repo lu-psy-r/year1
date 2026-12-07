@@ -126,7 +126,7 @@ The data are shared within your group, and it does not matter if the wording you
 -   The limit is **1500 words**. This excludes the title, abstract, figures, tables, code chunks and reference list. In-text citation are included in the word count. The abstract should be no longer than 150 words.
 -   Follow **APA 7** for headings, in-text citations, the reference list, and the presentation of statistics, tables and figures.
 
-::: {.callout-tip title="Checking your word count in RStudio}
+::: {.callout-tip title="Checking your word count in RStudio"}
 You can check your word count in RStudio while you write:
 
 1. Open your report (.qmd file) in RStudio.
