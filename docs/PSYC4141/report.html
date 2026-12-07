@@ -987,31 +987,6 @@ How to cite Gorilla?
 <li><strong>Link back to the hypotheses.</strong> State whether you reject or fail to reject the null hypothesis (never “accept” it), and what this means for your alternative hypothesis, e.g.&nbsp;“There was a weak, positive, statistically significant correlation between screen time and mind wandering, so the null hypothesis was rejected in favour of the alternative hypothesis.”</li>
 </ol>
 <p><strong>Tense:</strong> use the past tense for your findings (“Mind wandering was positively correlated with…”). Use the present tense when pointing the reader to a table or figure, because it is in front of them now (“Table 1 shows…”).</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Why APA does it this way">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Why APA does it this way
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><strong>Past tense for results:</strong> your results describe what happened in your sample, at the time you collected the data. Writing “was correlated” rather than “is correlated” also stops you claiming more than your data show.</li>
-<li><strong>Statistical symbols are in italics</strong> (<em>M</em>, <em>SD</em>, <em>N</em>, <em>r</em>, <em>p</em>) so they stand out from the text. <em>N</em> is the whole sample and <em>n</em> is part of it.</li>
-<li><strong>Spaces around =, &lt; and &gt;</strong> make statistics easier to read, just as spaces between words do.</li>
-<li><strong>Words or digits:</strong> small numbers read more naturally as words in a sentence. Digits are used wherever precision matters, such as data, measurements and scales, so readers can quickly spot and compare the values that carry your evidence.</li>
-<li><strong>Digits for all statistics:</strong> values such as <em>M</em> = 3.42 and <em>r</em> = .32 are always written in digits, however small. If a sentence would start with a number, rephrase it.</li>
-<li><strong>No leading zero for <em>r</em> and <em>p</em></strong> (.32, not 0.32), because these values can never be greater than 1. Values that can be greater than 1 keep the zero (<em>M</em> = 0.85), so the missing zero tells the reader something.</li>
-<li><strong>Degrees of freedom go in brackets.</strong> For a correlation, df = <em>N</em> − 2. This lets readers check your sample size.</li>
-<li><strong>Rounding:</strong> <em>r</em> to two decimal places, <em>p</em> to three. For means and standard deviations for integer-scale data (e.g., surveys): one decimal, and two decimals for other means and SDs. Your output shows many more digits, but they suggest a precision your data don’t have.</li>
-<li><strong>Exact <em>p</em> values</strong> give more information than “<em>p</em> &lt; .05”. Use <em>p</em> &lt; .001 for very small values.</li>
-<li><strong>The confidence interval</strong> shows the range of plausible values for the true correlation, so readers can see how precise your estimate is, not just whether it is significant.</li>
-</ul>
-<p>See the <a href="https://apastyle.apa.org/instructional-aids/numbers-statistics-guide.pdf"><strong>APA Style Guide - Numbers and Statistics</strong></a> for full guidance.</p>
-</div>
-</div>
 <div class="callout callout-style-default callout-warning callout-titled" title="Your code and your numbers must agree">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1023,6 +998,50 @@ Your code and your numbers must agree
 </div>
 <div class="callout-body-container callout-body">
 <p>Your Quarto document has to include the code for your descriptive statistics, your figure or table, and your correlation. Every number you write in the text must match what your code produces. Check them carefully before you submit.</p>
+</div>
+</div>
+<p>::: {.callout-tip title”Text, table or figure?“} How you present your numbers depends mainly on how many there are. A useful rule of thumb:</p>
+<ul>
+<li><strong>Three or fewer numbers:</strong> write them in a sentence. A table for two means would be more work for the reader than one sentence.</li>
+<li><strong>About 4 to 20 numbers:</strong> use a table, especially if the reader needs to compare values (for example, the means and standard deviations of several variables).</li>
+<li><strong>More than about 20 numbers, or a pattern or relationship:</strong> use a figure. A scatterplot shows a correlation more clearly than any list of numbers.</li>
+</ul>
+<p>A paragraph that has almost as many numbers as words is a sign that you need a table.</p>
+<p>Whichever you choose, <strong>report each number only once</strong>. If the means are in a table, do not repeat them in the text. Instead, use the text to point the reader to the table and tell them what to look for: “Table 1 shows that mind wandering scores were higher than…”. Every table and figure must be referred to in the text by its number.</p>
+<p>For example, if you have two variables, a sentence is enough: “Participants had a mean vocabulary score of 32.45 (<em>SD</em> = 6.18) and a mean reading comprehension score of 14.20 (<em>SD</em> = 3.05).” If you have more variables, put them in a table.</p>
+<p>How to insert a table in a Quarto document in RStudio:</p>
+<ol type="1">
+<li>Make sure you are in <strong>Visual mode</strong> of the Quarto document.</li>
+<li>Put your cursor where you want the table.</li>
+<li>Go to <strong>Table → Insert Table…</strong> in the editor toolbar. You can also use the shortcut Ctrl+Alt+T (Windows) or Cmd+Option+T (Mac), or type Ctrl+/ (Cmd+/ on Mac) and then “table”.</li>
+<li>In the dialog, set the number of rows and columns, choose whether you want a header row, and optionally add a caption. Then click OK.</li>
+</ol>
+<p>Click into the cells and type, just as you would in Word. :::</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Why APA does it this way">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Why APA does it this way
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><p><strong>Past tense for results:</strong> your results describe what happened in your sample, at the time you collected the data. Writing “was correlated” rather than “is correlated” also stops you claiming more than your data show.</p></li>
+<li><p><strong>Statistical symbols are in italics</strong> (<em>M</em>, <em>SD</em>, <em>N</em>, <em>r</em>, <em>p</em>) so they stand out from the text. <em>N</em> is the whole sample and <em>n</em> is part of it.</p></li>
+<li><p><strong>Spaces around =, &lt; and &gt;</strong> make statistics easier to read, just as spaces between words do.</p></li>
+<li><p><strong>Words or digits:</strong> small numbers read more naturally as words in a sentence. Digits are used wherever precision matters, such as data, measurements and scales, so readers can quickly spot and compare the values that carry your evidence.</p></li>
+<li><p><strong>Digits for all statistics:</strong> values such as <em>M</em> = 3.42 and <em>r</em> = .32 are always written in digits, however small. If a sentence would start with a number, rephrase it.</p></li>
+<li><p><strong>No leading zero for <em>r</em> and <em>p</em></strong> (.32, not 0.32), because these values can never be greater than 1. Values that can be greater than 1 keep the zero (<em>M</em> = 0.85), so the missing zero tells the reader something.</p></li>
+<li><p><strong>Degrees of freedom go in brackets.</strong> For a correlation, df = <em>N</em> − 2. This lets readers check your sample size.</p></li>
+<li><p><strong>Rounding:</strong> <em>r</em> to two decimal places, <em>p</em> to three. For means and standard deviations for integer-scale data (e.g., surveys): one decimal, and two decimals for other means and SDs. Your output shows many more digits, but they suggest a precision your data don’t have.</p></li>
+<li><p><strong>Exact <em>p</em> values</strong> give more information than “<em>p</em> &lt; .05”. Use <em>p</em> &lt; .001 for very small values.</p></li>
+<li><p><strong>The confidence interval</strong> shows the range of plausible values for the true correlation, so readers can see how precise your estimate is, not just whether it is significant.</p></li>
+<li><p><strong>Tables and figures are for when the text can’t cope.</strong> They let you present a lot of information compactly and make comparisons easy. Small amounts of data are quicker to read in a sentence.</p></li>
+<li><p><strong>Each number once:</strong> repeating the same values in a table and in the text wastes words and gives the reader two places to look. It also risks the two not matching.</p></li>
+</ul>
+<p>See the <a href="https://apastyle.apa.org/instructional-aids/numbers-statistics-guide.pdf"><strong>APA Style Guide - Numbers and Statistics</strong></a> and the <a href="https://apastyle.apa.org/style-grammar-guidelines/tables-figures"><strong>APA Style Guide - Tables and Figures</strong></a> for full guidance.</p>
 </div>
 </div>
 </section>

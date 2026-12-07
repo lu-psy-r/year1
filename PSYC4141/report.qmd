@@ -341,6 +341,33 @@ The results report **what you found**, without interpreting it. Interpretation g
 
 **Tense:** use the past tense for your findings ("Mind wandering was positively correlated with…"). Use the present tense when pointing the reader to a table or figure, because it is in front of them now ("Table 1 shows…").
 
+::: {.callout-warning title="Your code and your numbers must agree"}
+Your Quarto document has to include the code for your descriptive statistics, your figure or table, and your correlation. Every number you write in the text must match what your code produces. Check them carefully before you submit.
+:::
+
+::: {.callout-tip title"Text, table or figure?"}
+How you present your numbers depends mainly on how many there are. A useful rule of thumb:
+
+- **Three or fewer numbers:** write them in a sentence. A table for two means would be more work for the reader than one sentence.
+- **About 4 to 20 numbers:** use a table, especially if the reader needs to compare values (for example, the means and standard deviations of several variables).
+- **More than about 20 numbers, or a pattern or relationship:** use a figure. A scatterplot shows a correlation more clearly than any list of numbers.
+
+A paragraph that has almost as many numbers as words is a sign that you need a table.
+
+Whichever you choose, **report each number only once**. If the means are in a table, do not repeat them in the text. Instead, use the text to point the reader to the table and tell them what to look for: "Table 1 shows that mind wandering scores were higher than…". Every table and figure must be referred to in the text by its number.
+
+For example, if you have two variables, a sentence is enough: "Participants had a mean vocabulary score of 32.45 (*SD* = 6.18) and a mean reading comprehension score of 14.20 (*SD* = 3.05)." If you have more variables, put them in a table.
+
+How to insert a table in a Quarto document in RStudio:
+
+1. Make sure you are in **Visual mode** of the Quarto document.
+2. Put your cursor where you want the table.
+3. Go to **Table → Insert Table…** in the editor toolbar. You can also use the shortcut Ctrl+Alt+T (Windows) or Cmd+Option+T (Mac), or type Ctrl+/ (Cmd+/ on Mac) and then "table".
+4. In the dialog, set the number of rows and columns, choose whether you want a header row, and optionally add a caption. Then click OK.
+
+Click into the cells and type, just as you would in Word.
+:::
+
 ::: {.callout-note title="Why APA does it this way"}
 -   **Past tense for results:** your results describe what happened in your sample, at the time you collected the data. Writing "was correlated" rather than "is correlated" also stops you claiming more than your data show.
 -   **Statistical symbols are in italics** (*M*, *SD*, *N*, *r*, *p*) so they stand out from the text. *N* is the whole sample and *n* is part of it.
@@ -353,11 +380,11 @@ The results report **what you found**, without interpreting it. Interpretation g
 -   **Exact *p* values** give more information than "*p* \< .05". Use *p* \< .001 for very small values.
 -   **The confidence interval** shows the range of plausible values for the true correlation, so readers can see how precise your estimate is, not just whether it is significant.
 
-See the [**APA Style Guide - Numbers and Statistics**](https://apastyle.apa.org/instructional-aids/numbers-statistics-guide.pdf) for full guidance.
-:::
+- **Tables and figures are for when the text can't cope.** They let you present a lot of information compactly and make comparisons easy. Small amounts of data are quicker to read in a sentence.
+- **Each number once:** repeating the same values in a table and in the text wastes words and gives the reader two places to look. It also risks the two not matching.
 
-::: {.callout-warning title="Your code and your numbers must agree"}
-Your Quarto document has to include the code for your descriptive statistics, your figure or table, and your correlation. Every number you write in the text must match what your code produces. Check them carefully before you submit.
+See the [**APA Style Guide - Numbers and Statistics**](https://apastyle.apa.org/instructional-aids/numbers-statistics-guide.pdf) and the 
+[**APA Style Guide - Tables and Figures**](https://apastyle.apa.org/style-grammar-guidelines/tables-figures) for full guidance.
 :::
 
 #### Discussion {#sec-4141-guide-discussion}
