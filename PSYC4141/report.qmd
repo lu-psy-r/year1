@@ -345,7 +345,7 @@ The results report **what you found**, without interpreting it. Interpretation g
 Your Quarto document has to include the code for your descriptive statistics, your figure or table, and your correlation. Every number you write in the text must match what your code produces. Check them carefully before you submit.
 :::
 
-::: {.callout-tip title"Text, table or figure?"}
+::: {.callout-tip title="Text, table or figure?"}
 How you present your numbers depends mainly on how many there are. A useful rule of thumb:
 
 - **Three or fewer numbers:** write them in a sentence. A table for two means would be more work for the reader than one sentence.
