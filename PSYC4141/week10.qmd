@@ -115,8 +115,9 @@ The template you downloaded does not yet say which format to render to, so you n
 ```yaml
 format: docx
 ```
+5. On the final line before the dashes (`---`), change `echo: true` to `echo false`.
 
-Your YAML header should now look like this (your title will be different):
+Your YAML header should now look like this (your title and student ID will be different):
 
 ```yaml
 ---
@@ -127,7 +128,7 @@ abstract: |
   Your abstract ...
 format: docx
 execute:
-  echo: true
+  echo: false
 ---
 ```
 
