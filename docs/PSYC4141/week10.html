@@ -296,6 +296,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#step-7-finalise-your-references-and-check-apa-guidance" id="toc-step-7-finalise-your-references-and-check-apa-guidance" class="nav-link" data-scroll-target="#step-7-finalise-your-references-and-check-apa-guidance">Step 7: Finalise your References and check APA guidance</a></li>
   <li><a href="#step-8-check-your-report" id="toc-step-8-check-your-report" class="nav-link" data-scroll-target="#step-8-check-your-report">Step 8: Check your report</a></li>
   <li><a href="#step-9-submit-your-report" id="toc-step-9-submit-your-report" class="nav-link" data-scroll-target="#step-9-submit-your-report">Step 9: Submit your report</a></li>
+  <li><a href="#sec-4141-w10-troubleshooting" id="toc-sec-4141-w10-troubleshooting" class="nav-link" data-scroll-target="#sec-4141-w10-troubleshooting">Troubleshooting</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -577,6 +578,89 @@ Why one at a time?
 <li>Upload <strong>all three</strong> files from your Downloads folder: the .qmd and the .docx and the Feedback title sheet.</li>
 <li>Check that all three files are listed, then submit.</li>
 </ol>
+</section>
+</section>
+<section id="sec-4141-w10-troubleshooting" class="level3">
+<h3 class="anchored" data-anchor-id="sec-4141-w10-troubleshooting">Troubleshooting</h3>
+<p>Sometimes RStudio on the server shows a black or blank page, stops responding, or opens without your report. This is almost always caused by the <strong>session</strong> you are working in, not by the server, and your work is very rarely lost. A clean restart fixes it.</p>
+<div class="callout callout-style-default callout-important callout-titled" title="Your report is saved on the server">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Your report is saved on the server
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Your .qmd file lives on the server, not on your laptop. If it is not open in front of you, that does not mean it has gone. Step 5 shows you how to find it.</p>
+</div>
+</div>
+<section id="step-1-save-your-work" class="level4">
+<h4 class="anchored" data-anchor-id="step-1-save-your-work">Step 1: Save Your Work</h4>
+<p>If RStudio is still responding, save every open file first: <strong>File → Save All</strong>, or <strong>Cmd + Option + S</strong> (Mac) / <strong>Ctrl + Alt + S</strong> (Windows).</p>
+<p>If the page is black or blank and you cannot click anything, go straight to Step 2.</p>
+</section>
+<section id="step-2-close-extra-browser-tabs" class="level4">
+<h4 class="anchored" data-anchor-id="step-2-close-extra-browser-tabs">Step 2: Close Extra Browser Tabs</h4>
+<p>Check whether you have RStudio open in <strong>more than one</strong> browser tab or window (or on more than one device, for example a laptop and a library PC). Close all of them except one.</p>
+<p>Having the same session open in several places is one of the most common causes of blank pages and files that seem to vanish.</p>
+</section>
+<section id="step-3-quit-all-your-sessions" class="level4">
+<h4 class="anchored" data-anchor-id="step-3-quit-all-your-sessions">Step 3: Quit All Your Sessions</h4>
+<ol type="1">
+<li>Go to the server’s <strong>home page</strong>. In RStudio, click the <strong>house icon</strong> at the top right, or go to the server’s web address directly.</li>
+<li>You will see a list of your sessions. Tick <strong>all</strong> of them.</li>
+<li>Click <strong>Quit</strong>. Wait until the list is empty.</li>
+</ol>
+<p>If you can still use RStudio but do not see a house icon, use <strong>Session → Quit Session…</strong> instead.</p>
+</section>
+<section id="step-4-sign-out-and-sign-back-in" class="level4">
+<h4 class="anchored" data-anchor-id="step-4-sign-out-and-sign-back-in">Step 4: Sign Out and Sign Back In</h4>
+<ol type="1">
+<li>Click your <strong>username</strong> (or the <strong>Sign Out</strong> icon) at the top right and choose <strong>Sign Out</strong>.</li>
+<li>Close the browser tab.</li>
+<li>Open a new tab, go to the server’s web address, and sign in again.</li>
+<li>Start a <strong>new</strong> RStudio session.</li>
+</ol>
+</section>
+<section id="step-5-find-your-report" class="level4">
+<h4 class="anchored" data-anchor-id="step-5-find-your-report">Step 5: Find Your Report</h4>
+<ol type="1">
+<li>Go to the <strong>Files</strong> tab (bottom-right of RStudio).</li>
+<li>Open the folder where you saved your report. Click the <strong>Home</strong> link at the top of the Files tab if you need to start from the beginning.</li>
+<li>Click your <strong>.qmd</strong> file to open it.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Can't find it?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Can’t find it?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Look inside each of your folders, not only the top level.</li>
+<li>Check the <strong>Modified</strong> column: your report should show the last time you saved it.</li>
+<li>A .qmd file you downloaded to your own computer is a <strong>copy</strong>. Keep working in the file on the server.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="step-6-run-your-code-again" class="level4">
+<h4 class="anchored" data-anchor-id="step-6-run-your-code-again">Step 6: Run Your Code Again</h4>
+<p>Restarting clears everything that was loaded in R, so your data and results will be gone from the <strong>Environment</strong> tab. This is normal. Run your code blocks again from the top (or click <strong>Run → Run All</strong>) before carrying on.</p>
+</section>
+<section id="still-not-working" class="level4">
+<h4 class="anchored" data-anchor-id="still-not-working">Still Not Working?</h4>
+<p>If you have done every step above and the problem continues, post on the Moodle Q&amp;A forum and include:</p>
+<ul>
+<li>what you see (a screenshot helps);</li>
+<li>which browser you are using;</li>
+<li>that you have already quit your sessions and signed out and back in.</li>
+</ul>
 
 
 </section>

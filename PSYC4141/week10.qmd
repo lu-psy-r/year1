@@ -190,3 +190,62 @@ If anything is wrong, fix it in the .qmd file in RStudio, save, render again (St
 1. Go to the submission point for this assignment on Moodle.
 2. Upload **all three** files from your Downloads folder: the .qmd and the .docx and the Feedback title sheet.
 3. Check that all three files are listed, then submit.
+
+### Troubleshooting {#sec-4141-w10-troubleshooting}
+
+Sometimes RStudio on the server shows a black or blank page, stops responding, or opens without your report. This is almost always caused by the **session** you are working in, not by the server, and your work is very rarely lost. A clean restart fixes it.
+
+::: {.callout-important title="Your report is saved on the server"}
+Your .qmd file lives on the server, not on your laptop. If it is not open in front of you, that does not mean it has gone. Step 5 shows you how to find it.
+:::
+
+#### Step 1: Save Your Work
+
+If RStudio is still responding, save every open file first: **File → Save All**, or **Cmd + Option + S** (Mac) / **Ctrl + Alt + S** (Windows).
+
+If the page is black or blank and you cannot click anything, go straight to Step 2.
+
+#### Step 2: Close Extra Browser Tabs
+
+Check whether you have RStudio open in **more than one** browser tab or window (or on more than one device, for example a laptop and a library PC). Close all of them except one.
+
+Having the same session open in several places is one of the most common causes of blank pages and files that seem to vanish.
+
+#### Step 3: Quit All Your Sessions
+
+1. Go to the server's **home page**. In RStudio, click the **house icon** at the top right, or go to the server's web address directly.
+2. You will see a list of your sessions. Tick **all** of them.
+3. Click **Quit**. Wait until the list is empty.
+
+If you can still use RStudio but do not see a house icon, use **Session → Quit Session...** instead.
+
+#### Step 4: Sign Out and Sign Back In
+
+1. Click your **username** (or the **Sign Out** icon) at the top right and choose **Sign Out**.
+2. Close the browser tab.
+3. Open a new tab, go to the server's web address, and sign in again.
+4. Start a **new** RStudio session.
+
+#### Step 5: Find Your Report
+
+1. Go to the **Files** tab (bottom-right of RStudio).
+2. Open the folder where you saved your report. Click the **Home** link at the top of the Files tab if you need to start from the beginning.
+3. Click your **.qmd** file to open it.
+
+::: {.callout-tip title="Can't find it?"}
+- Look inside each of your folders, not only the top level.
+- Check the **Modified** column: your report should show the last time you saved it.
+- A .qmd file you downloaded to your own computer is a **copy**. Keep working in the file on the server.
+:::
+
+#### Step 6: Run Your Code Again
+
+Restarting clears everything that was loaded in R, so your data and results will be gone from the **Environment** tab. This is normal. Run your code blocks again from the top (or click **Run → Run All**) before carrying on.
+
+#### Still Not Working?
+
+If you have done every step above and the problem continues, post on the Moodle Q&A forum and include:
+
+- what you see (a screenshot helps);
+- which browser you are using;
+- that you have already quit your sessions and signed out and back in.
