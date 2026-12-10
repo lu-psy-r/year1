@@ -178,7 +178,6 @@ If you tick both files at once, RStudio downloads them together as a single .zip
 Open the .docx file on your own computer and check that:
 
 - every section of your report is there, in the right order;
-- your code and its output are shown;
 - your tables and figures appear;
 - no instructions or comments from the template are left over;
 - every number in your text matches your output.
